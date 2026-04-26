@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Setyo 🎉</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+    overflow: hidden;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+h1 { font-size: 45px; }
+h2 { font-size: 30px; }
+p { font-size: 20px; }
+
+button {
+    padding: 15px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    background-color: #ffffff;
+    color: #ff4081;
+    cursor: pointer;
+}
+
+.hidden { display: none; }
+
+#surprise {
+    margin-top: 30px;
+    animation: fadeIn 2s;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🎂 Happy Birthday 🎂</h1>
+    <h2>Setyo Wibowo ke-21 🎉</h2>
+    <p>Semoga panjang umur, sehat selalu, dan sukses selalu 💖</p>
+
+    <button onclick="showSurprise()">Klik untuk kejutan 🎁</button>
+
+    <div id="surprise" class="hidden">
+        <h2>🎉 Selamat Ulang Tahun! 🎉</h2>
+        <p>Di umur 21 ini, semoga semua impianmu tercapai ✨</p>
+        <p><b>From: Amanda 💕</b></p>
+    </div>
+</div>
+
+<script>
+function showSurprise() {
+    document.getElementById("surprise").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
